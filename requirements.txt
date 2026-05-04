@@ -1,0 +1,9 @@
+
+
+ultralytics==8.3.246
+numpy==1.26.4
+opencv-python==4.11.0.86
+matplotlib==3.10.8
+cython==3.2.4
+lap==0.5.13
+# torch and torchvision are installed separately from the PyTorch CPU wheel index if needed.

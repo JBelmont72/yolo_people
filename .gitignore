@@ -1,0 +1,52 @@
+# ByteTracker / Python
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+
+# Virtual environment
+venv/
+env/
+.env
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# ByteTracker outputs (if any)
+output/
+
+
+# updated for this particular folder 5 may26
+# virtual environments
+venv/
+.venv/
+myYOLO311/
+myYOLO/
+YOLO/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS/editor
+.DS_Store
+.vscode/
+
+# model/output files, optional
+runs/
+output/
+*.pt
+*.onnx
+*.engine
+*_ncnn_model/
